@@ -1,1 +1,2 @@
 bienSOFinal.zip filter=lfs diff=lfs merge=lfs -text
+xuLyAnh.zip filter=lfs diff=lfs merge=lfs -text
